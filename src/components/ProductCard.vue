@@ -197,9 +197,9 @@ export default {
   },
   methods: {
     handleImageError(event) {
-      if (this.data && this.data.id && !event.target.dataset.fallbackApplied) {
+      if (!event.target.dataset.fallbackApplied) {
         event.target.dataset.fallbackApplied = 'true';
-        event.target.src = '/assets/products/' + this.data.id + '.png';
+        event.target.src = (this.$cdn_base_url || 'https://cdn.inovuslabs.org') + '/assets/no-image.png';
       }
     }
   }

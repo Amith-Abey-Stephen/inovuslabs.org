@@ -144,7 +144,7 @@
 
     import PublicLayout from "@/layouts/PublicLayout.vue";
 
-    import { getBlogPosts, getBlogAuthors } from "@/API/index.js";
+    import { getBlogPosts, getBlogAuthors, CDN_BASE_URL } from "@/API/index.js";
 
     export default {
         name: 'BlogView',
@@ -195,7 +195,7 @@
                         mode: "approximate"
                     }
                 ],
-                default_image: "/assets/no-image.png",
+                default_image: (CDN_BASE_URL || '') + "/assets/no-image.png",
             }
         },
 

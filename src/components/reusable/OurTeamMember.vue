@@ -101,17 +101,10 @@
         },
         methods: {
             onAvatarError(event) {
-                const currentSrc = event.target.src;
-                if (currentSrc.includes('cdn.inovuslabs.org')) {
-                    try {
-                        const parsed = new URL(currentSrc);
-                        event.target.src = parsed.pathname;
-                        return;
-                    } catch (e) {
-                        // ignore
-                    }
+                const fallback = (this.$cdn_base_url || 'https://cdn.inovuslabs.org') + '/assets/no-image.png';
+                if (event.target.src !== fallback) {
+                    event.target.src = fallback;
                 }
-                event.target.src = '/assets/no-image.png';
             }
         }
     }
