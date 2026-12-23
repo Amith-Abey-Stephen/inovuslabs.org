@@ -5525,6 +5525,30 @@ export const getProducts = async () => {
             backlinkAnchor: 'Generate AI Reports with DocGen (docgen.inovuslabs.org)'
         },
         {
+            id: 'inoqr',
+            name: 'InoQr',
+            domain: 'qr.inovuslabs.org',
+            url: 'https://qr.inovuslabs.org',
+            thumbnail: BASE_URL + '/assets/products/inoqr.png',
+            tagline: 'Free Static & Dynamic QR Studio',
+            subtitle: 'Open-Source Static & Dynamic QR Code Studio',
+            description: 'InoQr is a free, open-source QR code studio built by Inovus Labs—with no plans, paywalls, or scan limits. Generate permanent static QR codes locally in your browser without signing in, or create dynamic QR codes with editable destinations, custom styling, folder organization, and privacy-first scan counts.',
+            fullDescription: 'InoQr is a free, open-source QR code studio built by Inovus Labs—with no plans, paywalls, or scan limits. Generate permanent static QR codes locally in your browser without signing in, or create dynamic QR codes with editable destinations, custom styling, folder organization, and privacy-first scan counts.',
+            category: 'Productivity & Utilities',
+            status: 'live',
+            badge: 'Live Product',
+            color: 'from-indigo-500 to-blue-500',
+            accent: '#4f46e5',
+            highlights: [
+                'Static & Dynamic QRs — Local browser-only static codes plus editable short-link dynamic codes',
+                'Full Visual Customization — Custom module shapes, eye styles, gradients, center logos, and PNG/SVG export',
+                'Privacy-First & 100% Free — No tracking identifiers in scan analytics, no paywalls, and no scan limits'
+            ],
+            techStack: ['React', 'TypeScript', 'Vite', 'FastAPI', 'Python', 'Self-Hosted'],
+            ctaText: 'Open InoQr',
+            backlinkAnchor: 'Visit InoQr (qr.inovuslabs.org)'
+        },
+        {
             id: 'inomail',
             name: 'InoMail',
             domain: 'inomail.inovuslabs.org',
